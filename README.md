@@ -73,6 +73,10 @@ In development — scaffolding and design phase.
 - TODO: integrate Nav2 path planning
 - TODO: real-world testing + demo video
 
+## License
+
+MIT — see the [LICENSE](LICENSE) file.
+
 ## Contact
 
 Bhavya Dosi — [LinkedIn](https://www.linkedin.com/in/bhavya-dosi)
