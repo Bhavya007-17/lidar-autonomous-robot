@@ -1,0 +1,18 @@
+# ROS 2 / colcon
+build/
+install/
+log/
+
+# C++ build artifacts
+*.o
+*.obj
+*.so
+*.a
+build-*/
+cmake-build-*/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*:Zone.Identifier
